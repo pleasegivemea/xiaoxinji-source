@@ -166,4 +166,5 @@ export default defineConfig({
       },
     },
   },
+  base: '/xiaoxinji-source/',
 })
