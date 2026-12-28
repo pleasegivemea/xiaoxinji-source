@@ -65,26 +65,26 @@ export default defineConfig({
         display_override: ['standalone', 'minimal-ui'],
         id: '/',
         orientation: 'portrait',
-        start_url: '/',
-        scope: '/',
+        start_url: '/xiaoxinji-source/',
+        scope: '/xiaoxinji-source/',
         icons: [
           // PNG 192x192: all browsers + iOS apple-touch-icon
           {
-            src: 'pwa-192x192.png',
+            src: '/xiaoxinji-source/pwa-192x192.png',
             sizes: '192x192',
             type: 'image/png',
             purpose: 'any'
           },
           // PNG 512x512: Android splash screen, install prompt
           {
-            src: 'pwa-512x512.png',
+            src: '/xiaoxinji-source/pwa-512x512.png',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'any'
           },
           // Maskable: Android adaptive icon (uses safe zone)
           {
-            src: 'pwa-512x512.png',
+            src: '/xiaoxinji-source/pwa-512x512.png',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'maskable'
